@@ -57,7 +57,22 @@ De HTML van de website geeft onwijs veel errors
 
 Hier moet absoluut naar gekeken worden. Ik denk dat een grootste probleem ligt bij het maken van de website in Wordpress. Ik denk dat doordat er veel plugins gebruik worden de errors blijven opstapelen omdat alle plugins anders met de website communiceren.
 
- 
+### Alt atributes
+
+Alt atributes kloppen net als bij de check van Lighthouse hier ook niet, veel elementen op de website doen het wel goed maar er zijn er ook een aantal die nog niet kloppen
+
+### Headings
+
+De titels zijn niet goed opgebouwd op de website, ze staan niet op chronologische volgorde van de website. Echter is dit wel erg gemakkelijk om aan te passen. 
+
+### Buttons
+
+Wat de buttons betreft vind ik het een ingewikkeld probleem. De button (hieronder te zien) heeft niet het uiterlijk van een button.
+
+<img width="220" alt="image" src="https://user-images.githubusercontent.com/112857190/198003499-72653407-d8b0-4c65-b403-ca5ba12ea638.png">
+
+Nu word de tag `a` gebruikt om de link te creëren, maar ik denk dat het misschien beter om de links als buttons te coderen.
+
 
 ## Screen reader test
 
@@ -66,4 +81,8 @@ De website van Tivoli is niet geschikt voor screen readers. Veel elementen worde
 Door namen van elementen juist op te bouwen kunnen ze voorkomen dat de screen reader dingen dubbel benoemd. 
 Teksten die op de pagina worden niet benoemd door de reader. Alle knoppen worden wel benoemd, maar het is niet duidelijk waar de knop op slaat.
 
+
+## Conclusie
+
+De toegankelijkheid van de website is redelijk goed, er zijn een aantal dingen wat wel echt verbeterd kan worden. De website is doormiddel van tab prima te bedienen maar het kan beter. De screenreader is wel een aandachtspunt. Ook hierbij geldt dat het wel mogelijk is om de site te bezoeken maar het is absoluut niet gebruiksvriendelijk en toegankelijk. Ik denk dat in de huidige maatschappij Tivoli enorm veel baad heeft bij het toegankelijker maken van hun website. 
 
