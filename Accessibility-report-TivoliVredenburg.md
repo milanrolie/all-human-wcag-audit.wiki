@@ -33,6 +33,18 @@ Dit probleem is op te lossen door het contrast te vergroten. Er zijn meerdere to
 
 "Heading elements are not in a sequentially-descending order" Deze error betekend dat de volgorde van Headings niet klopt op de pagina. In veel gevallen is de staat boven in de pagina heading 2, alles wat daaronder staat zal andere heading namen moeten hebben oplopend naar 6. Deze structuur is belangrijk om consistent in de website te zetten zodat het navigeren makkelijk wordt gemaakt.
 
+### Interactive elements
+
+De buttons en links op de website van Tivoli zijn wel te onderscheiden van de rest van de content, het enige probleem is dat de rest van de content überhaupt niet wordt weergegeven als je er doorheen gaat met tab of een screen reader. Dit is op te lossen door alle elementen de juiste benaming te geven en je HTML semantisch op te bouwen.
+
+### Keyboard
+
+Met een keyboard door de website gaan kan, maar is niet optimaal. De eerste 5 tabs die je indrukt geven niets weer. Daarna kom je gelijk bij het menu, dit vind ik erg goed. Het probleem met het menu is wel dat deze niet automatisch opent, maar wel door alle links binnen het menu gaat. Dit betekend dat je op iedere pagina eerst het volledige menu door moet gaan als je naar de pagina wilt. 
+
+### Headings and landmarks
+
+Tivoli heeft hun website netjes opgebouwd. Alle onderdelen in de website zijn netjes vernoemd.
+
 ### Manual check
 
 Niet alles kan gecheckt worden door de Lighthouse tool. Lighthouse heeft een kopje waarbij zij dingen aankaarten waar handmatig even naar gekeken moet worden. Hierdoor kun je aan de hand van de lijst de website checken op volledige accesebility.
