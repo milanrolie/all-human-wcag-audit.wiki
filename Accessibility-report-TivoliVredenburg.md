@@ -10,21 +10,23 @@ Hier kun je de website bezoeken: www.tivolivredenburg.nl
 
 ### Alt attributes
 
-Image elements do not have [alt] attributes Deze error komt veel voor op de website, hierdoor is het met een screen reader erg moeilijk om te navigeren door de website. Deze error is wel makkelijk op te lossen. Door de regel <img src="img_girl.jpg" alt="Girl in a jacket"> kun je beschrijven wat er wordt voorgelezen als mensen een screen reader gebruiken of als de afbeelding door omstandigheden niet geladen kan worden.
+Image elements do not have [alt] attributes Deze error komt veel voor op de website, hierdoor is het met een screen reader erg moeilijk om te navigeren door de website. Deze error is wel makkelijk op te lossen. Door de regel `<img src="img_girl.jpg" alt="Girl in a jacket">` kun je beschrijven wat er wordt voorgelezen als mensen een screen reader gebruiken of als de afbeelding door omstandigheden niet geladen kan worden.
 Al heb je een afbeelding op de achtergrond staan die geen toegevoegde waarde heeft voor mensen met een screen reader kun je in de alt tekst een spatie toevoegen. Hierdoor wordt er niets voorgelezen.
 
 ### Links
 
 "Links do not have a discernible name" Deze error komt op de website ook veel voor. Dit is eigenlijk een vervolg op het vorige punt van de Alt tekst. Hierbij is alleen het probleem dat met een screen reader niet wordt voorgelezen waar de link heen gaat.
 
-image
+<img width="674" alt="image" src="https://user-images.githubusercontent.com/112857190/197980329-68a55b51-e85d-42ff-985b-baa1c5ebcff1.png">
+
 Ook deze error is simpel op te lossen door middel van een alt attribute.
 
- ###Contrast
+### Contrast
 
 Contrast ratio is belangrijk voor een website. Veel mensen hebben last van slechtziendheid of kleurenblind. Hierdoor is het een must om genoeg contrast te hebben op de website. Tivoli maakt gebruik van de kleuren grijs op wit, voor mensen die slechtziend zijn is dit moeilijk te lezen. Hieronder een voorbeeld vanuit de Tivoli website:
 
-image
+<img width="320" alt="image" src="https://user-images.githubusercontent.com/112857190/197980805-060b6bc8-ded5-4d39-8f38-7fc4664a153f.png">
+
 Dit probleem is op te lossen door het contrast te vergroten. Er zijn meerdere tools waarmee je het contrast kunt controleren, deze tools kun je gebruiken bij het opzetten van een website.
 
 ### Heading elements
