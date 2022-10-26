@@ -55,4 +55,15 @@ De HTML van de website geeft onwijs veel errors
 
 <img width="106" alt="image" src="https://user-images.githubusercontent.com/112857190/197986610-7959c1e3-d9f6-4bb4-b244-8c1163220856.png">
 
-Hier moet absoluut naar gekeken worden. Ik denk dat een grootste probleem ligt bij het maken van de website in Wordpress. Ik denk dat doordat er veel plugins gebruik worden de errors blijven opstapelen omdat alle plugins anders met de website communiceren. 
+Hier moet absoluut naar gekeken worden. Ik denk dat een grootste probleem ligt bij het maken van de website in Wordpress. Ik denk dat doordat er veel plugins gebruik worden de errors blijven opstapelen omdat alle plugins anders met de website communiceren.
+
+ 
+
+## Screen reader test
+
+De website van Tivoli is niet geschikt voor screen readers. Veel elementen worden opgenoemd met verkeerde namen, er is niets van te begrijpen. Dit is een groot gemis voor de website, ik denk dat het heel belangrijk is voor een bedrijf waarin geluid en muziek centraal staat de website ook toegankelijk is voor mensen waarbij geluid het enige is waarmee ze de website kunnen gebruiken. Ik raad Tivoli aan om hier goed naar te kijken en aandacht aan te besteden. 
+
+Door namen van elementen juist op te bouwen kunnen ze voorkomen dat de screen reader dingen dubbel benoemd. 
+Teksten die op de pagina worden niet benoemd door de reader. Alle knoppen worden wel benoemd, maar het is niet duidelijk waar de knop op slaat.
+
+
